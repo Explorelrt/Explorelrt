@@ -2,7 +2,7 @@
 <a href="https://www.linkedin.com/in/bipinbudhathoki/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://explorelrt.com/"><img src="https://img.shields.io/badge/Portfolio-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 
-I am an IT professional, experienced in solving complex and real world problems. 
+I am an IT professional, experienced in providing support and troubleshoot problems. 
 
 ## Objective
 My journey in technology has helped me to develop curiosity in networking. I am dedicated to learn further about networking and advance myself doing related projects. 
