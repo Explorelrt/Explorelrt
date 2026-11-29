@@ -8,7 +8,9 @@ I am an IT professional, experienced in providing support and troubleshoot probl
 My journey in technology has helped me to develop curiosity in networking. I am dedicated to learn further about networking and advance myself doing related projects. 
 
 ## Projects
-- [Implementing AAA Authentication and Network Services](https://github.com/Explorelrt/Configure-Access-Control/blob/main/README.md)
+- [Networking with Cisco Packet Tracer](https://github.com/Explorelrt/networking-with-cisco-packet-tracer/blob/main/README.md)
+- [Network Addressing and Troubleshooting](https://github.com/Explorelrt/network-addressing-and-troubleshooting/blob/main/README.md)
+- [Network Support and Security](https://github.com/Explorelrt/network-support-and-security/blob/main/README.md)
 
 ## Certifications
 <a href="https://learn.microsoft.com/api/credentials/share/en-us/BIPINBUDHATHOKI-8638/DC42794FE6C2D83B?sharingId=718D6E70BA286B39">
