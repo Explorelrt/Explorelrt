@@ -9,9 +9,9 @@ My journey in technology has helped me to develop curiosity in networking. I am 
 
 ## Projects
 - [Networking with Cisco Packet Tracer](https://github.com/Explorelrt/networking-with-cisco-packet-tracer/blob/main/README.md)
-- [Network Addressing and Troubleshooting](https://github.com/Explorelrt/network-addressing-and-troubleshooting/blob/main/README.md)
 - [Network Support and Security](https://github.com/Explorelrt/network-support-and-security/blob/main/README.md)
-
+- [Switching, Routing and Wireless Essentials](https://github.com/Explorelrt/switching-routing-and-wireless-essentials/blob/main/README.md)
+  
 ## Certifications
 <a href="https://learn.microsoft.com/api/credentials/share/en-us/BIPINBUDHATHOKI-8638/DC42794FE6C2D83B?sharingId=718D6E70BA286B39">
   <img src="https://img.shields.io/badge/-AZ--900-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
